@@ -9,7 +9,6 @@ int main(){
     string grade[] = { "A", "B+", "B", "C+", "C", "D+", "D", "F" , "W" } ;
     cout << "Press Enter 3 times to reveal your future.";
     
-    
     while (i < 3){
         cin.get();
         i++ ;
